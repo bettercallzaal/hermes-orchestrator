@@ -26,8 +26,7 @@ const PII_PHONE_INTL_RE = /\+\d{1,3}[\s.-]*\d[\d\s.-]{5,}/
 
 // Allowlisted emails (public ZAO addresses) - may appear in episodes
 const ALLOWLISTED_EMAILS = new Set([
-  'zaal@thezao.com',
-  'zaalp99@gmail.com',
+  'info@thezao.com',
   'zaal@bettercallzaal.com',
   'zoe-zao@agentmail.to',
   'hello@thezao.com',

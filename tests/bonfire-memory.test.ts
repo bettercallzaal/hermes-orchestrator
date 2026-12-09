@@ -98,7 +98,7 @@ describe('BonfireMemory PII & Secret Scanning', () => {
         runner: 'hermes',
         durationMs: 1000,
         costUsd: 0.01,
-        summary: 'Contacted zaal@thezao.com about the update',
+        summary: 'Contacted zaal@bettercallzaal.com about the update',
       },
       occurredAt: new Date().toISOString(),
     }
